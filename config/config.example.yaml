@@ -1,0 +1,57 @@
+# reels-workflow configuration
+# Copy to config.yaml and fill in your values
+
+composio:
+  api_key: "ck_YOUR_KEY_HERE"     # From composio.dev dashboard
+  user_id: "user_YOUR_ID"         # Your Composio user ID
+
+youtube:
+  channel_id: "UC_YOUR_CHANNEL"   # Your YouTube channel ID
+  channel_handle: "@YourHandle"   # Your @handle
+
+reels:
+  # Output settings
+  resolution: "1080x1920"         # Vertical 9:16
+  fps: 30
+  max_duration: 60                # seconds
+  min_duration: 15                # seconds
+  max_file_size_mb: 50
+
+  # Video codec
+  video_codec: "libx264"
+  video_bitrate: "2M"
+  audio_codec: "aac"
+  audio_bitrate: "128k"
+
+  # Text overlays
+  hook_text: "🔥 Watch this!"
+  hook_position: "top"            # top, center, bottom
+  hook_font_size: 48
+  hook_font_color: "white"
+
+  cta_text: "Follow for more Amazon tips!"
+  cta_position: "bottom"
+  cta_font_size: 36
+  cta_font_color: "white"
+
+  # Subtitles
+  subtitle_font: "Arial"
+  subtitle_font_size: 28
+  subtitle_font_color: "&H00FFFFFF"   # ASS format: white
+  subtitle_outline_color: "&H00000000" # black
+  subtitle_outline_width: 2
+  subtitle_position: 2                 # ASS alignment: 2 = bottom center
+
+  # Clip selection
+  clip_types:
+    - "key_teaching_moment"
+    - "actionable_tip"
+    - "common_mistake"
+    - "quick_win"
+    - "memorable_quote"
+
+paths:
+  downloads: "output/downloads"
+  transcripts: "output/transcripts"
+  clips: "output/clips"
+  reels: "output/reels"
