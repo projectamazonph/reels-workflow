@@ -100,6 +100,16 @@ reels:
 Internal use — Project Amazon PH
 
 
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Automation | n8n workflow |
+| Integration | Reels/social media APIs |
+| Scheduling | n8n cron trigger |
+| Monitoring | n8n execution logs |
+
 ## 📊 Codegraph
 
 See [codegraphs/reels-workflow.md](./codegraphs/reels-workflow.md) for the full dependency graph.
