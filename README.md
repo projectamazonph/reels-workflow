@@ -98,3 +98,8 @@ reels:
 ## License
 
 Internal use — Project Amazon PH
+
+
+## 📊 Codegraph
+
+See [codegraphs/reels-workflow.md](./codegraphs/reels-workflow.md) for the full dependency graph.
